@@ -65,7 +65,7 @@ DISEASE-PREDICTION/
 
 ---
 
->Run backend:
+# Run backend:
 
 uvicorn app:app --reload
 
