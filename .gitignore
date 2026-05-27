@@ -1,0 +1,14 @@
+# Node/React
+node_modules/
+frontend/build/
+.env
+
+# Python/FastAPI
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# VS Code
+.history/
