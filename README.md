@@ -73,3 +73,7 @@ uvicorn app:app --reload
 cd frontend
 npm install
 npm start
+
+## 👤 Author
+
+**Zain Ali YOUSAF** Computer Science Student at the University of Gujrat.
