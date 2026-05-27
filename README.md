@@ -63,13 +63,14 @@ DISEASE-PREDICTION/
 │       └── services/    # API interaction logic
 └── README.md
 
+```text
 ---
 
-# Run backend:
+## Run backend:
 
 uvicorn app:app --reload
 
->Frontend Setup (React)
+## Frontend Setup (React)
 cd frontend
 npm install
 npm start
